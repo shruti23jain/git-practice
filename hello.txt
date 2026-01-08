@@ -3,4 +3,4 @@ This is my first file.
 
 I am learning git step by step.
 
-This change is from feature branch.
+This line is edited in FEATURE branch
